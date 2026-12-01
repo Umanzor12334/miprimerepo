@@ -1,2 +1,2 @@
 # miprimerepo
-mi primer repositori. lol
+mi primer repositorio
